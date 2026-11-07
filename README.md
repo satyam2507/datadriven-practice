@@ -1,6 +1,6 @@
-# satyam_srivastava's data engineering practice
+# data_gig's data engineering practice
 
-Scored work from [DataDriven](https://datadriven.io/u/satyam_srivastava), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+Scored work from [DataDriven](https://datadriven.io/u/data_gig), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
 
 <!-- datadriven:index:start -->
 
