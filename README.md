@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/data_gig), committed here 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-10-29 |
-| [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Medium | 2026-10-25 |
+| [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-25 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-25 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-23 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-09-26 |
